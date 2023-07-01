@@ -1,4 +1,4 @@
-# RequestMocker - Comprehensive Wiki
+# RequestMocker
 
 ## Introduction
 

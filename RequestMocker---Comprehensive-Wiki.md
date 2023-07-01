@@ -1,5 +1,3 @@
-# RequestMocker
-
 ## Introduction
 
 RequestMocker is a versatile tool that is primarily aimed at front-end developers. Its main purpose is to simplify the testing process of HTTP requests by simulating server responses. 
